@@ -155,9 +155,9 @@
             "maxTokensField": "max_tokens"
           },
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cacheRead": 0.03,
+            "input": 0.188,
+            "output": 0.625,
+            "cacheRead": 0.038,
             "cacheWrite": 0
           }
         },
@@ -345,31 +345,6 @@
           }
         },
         {
-          "id": "gemini-4-argon",
-          "name": "Gemini 4 Argon",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "low": "low",
-            "medium": "medium",
-            "high": "high"
-          },
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1048576,
-          "maxTokens": 65536,
-          "compat": {
-            "maxTokensField": "max_tokens"
-          },
-          "cost": {
-            "input": 2,
-            "output": 10,
-            "cacheRead": 0.1,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "gemini-4-carbon",
           "name": "Gemini 4 Carbon",
           "reasoning": true,
@@ -388,9 +363,9 @@
             "maxTokensField": "max_tokens"
           },
           "cost": {
-            "input": 2,
-            "output": 10,
-            "cacheRead": 0.1,
+            "input": 4,
+            "output": 20,
+            "cacheRead": 0.2,
             "cacheWrite": 0
           }
         },
@@ -417,6 +392,32 @@
             "input": 1.5,
             "output": 7.5,
             "cacheRead": 0.075,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "compat": {
+            "maxTokensField": "max_tokens"
+          },
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cacheRead": 0.15,
             "cacheWrite": 0
           }
         }

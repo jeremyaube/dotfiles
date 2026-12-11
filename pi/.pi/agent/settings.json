@@ -1,13 +1,14 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.9.1",
   "defaultProvider": "forra",
-  "defaultModel": "deepseek-v4.1-flash-1017",
-  "defaultThinkingLevel": "high",
+  "defaultModel": "gemini-4-neon",
+  "defaultThinkingLevel": "medium",
   "hideThinkingBlock": false,
   "theme": "dark",
   "packages": [
     "npm:pi-web-access",
-    "npm:@mirego/pi-forra-attribution"
+    "npm:@mirego/pi-forra-attribution",
+    "npm:@marclefrancois/pi-jev-guard"
   ],
   "fullscreenCopyOnSelect": false,
   "outputPad": 1,
@@ -25,6 +26,8 @@
     "npm:{packageName}"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
-  }
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:@marclefrancois/pi-jev-guard\",\"scope\":\"user\"}": "0.3.3"
+  },
+  "radiusIntroShown": true
 }
