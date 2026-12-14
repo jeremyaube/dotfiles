@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "forra",
   "defaultModel": "gemini-4-neon",
   "defaultThinkingLevel": "medium",
@@ -7,7 +7,6 @@
   "theme": "dark",
   "packages": [
     "npm:pi-web-access",
-    "npm:@mirego/pi-forra-attribution",
     "npm:@marclefrancois/pi-jev-guard"
   ],
   "fullscreenCopyOnSelect": false,
